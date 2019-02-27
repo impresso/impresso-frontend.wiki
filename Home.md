@@ -2,10 +2,6 @@
 
 **The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
-
-
-
-
 Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release.
 
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
