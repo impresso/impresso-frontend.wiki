@@ -1,60 +1,64 @@
-# github-markdown-css
+# February 2019: Alpha release 
+**The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
-> The minimal amount of CSS to replicate the GitHub Markdown style
+Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release. 
 
-[<img src="https://cloud.githubusercontent.com/assets/170270/5219062/f22a978c-7685-11e4-8316-af25b6c89bc0.png" width="300">](http://sindresorhus.com/github-markdown-css)
+_Have you noticed something wrong or irritating in the interface? Please email us at [info@impresso-project.ch](mailto:info@impresso-project.ch) or use the button on the lower right to let us know._
 
-## [Demo](http://sindresorhus.com/github-markdown-css)
+Below you will find a short overview of what to expect from this release:
 
+## Corpus
+For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
-## Install
+## Named entities mentions
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
 
-Download [manually](https://raw.githubusercontent.com/sindresorhus/github-markdown-css/gh-pages/github-markdown.css), from [CDNJS](https://cdnjs.com/libraries/github-markdown-css), or with npm:
+## Topic models
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
+ 
+## Collections
+ 
+Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
-```
-$ npm install github-markdown-css
-```
+## Known bugs or imperfections:
 
+* highlighting does not always work, we are working on it
 
-## Usage
+# April 2019: Beta release  
+**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
+ 
+## Corpus
+We will add the **Luxembourgish newspaper** collections to the corpus. Additional **metadata** will be added to allow better filtering.
 
-Import the `github-markdown.css` file and add a `markdown-body` class to the container of your rendered Markdown and set a width for it. GitHub uses `980px` width and `45px` padding, and `15px` padding for mobile.
+## Named entities
+Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page **which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
-```html
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="github-markdown.css">
-<style>
-	.markdown-body {
-		box-sizing: border-box;
-		min-width: 200px;
-		max-width: 980px;
-		margin: 0 auto;
-		padding: 45px;
-	}
+## Collections and queries
+You will be able to **tag articles** in your collections and use those tags to retrieve subsets of your articles across collections.
+ 
+# June 2019: Public release
+**For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland and the German-speaking community of Belgium to the corpus.**
+ 
+## Corpus
+We will add more newspapers from Switzerland (**Schweizerisches Wirtschaftsarchiv, Bundesblatt**) together with the newspaper from the German-speaking community of **Belgium** to the corpus.
 
-	@media (max-width: 767px) {
-		.markdown-body {
-			padding: 15px;
-		}
-	}
-</style>
-<article class="markdown-body">
-	<h1>Unicorns</h1>
-	<p>All the things</p>
-</article>
-```
+## Search
+We will add a **visual search** function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
 
+You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as so-called **recipes**: examples for advanced searches that you can easily adapt for your own purposes.
 
-## How
+## Text reuse
+You will be able to **search for recurrent text segments** throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
-See [`generate-github-markdown-css`](https://github.com/sindresorhus/generate-github-markdown-css) for how it's generated and ability to generate your own.
+## Collections
+We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
+## Recommendations
+A first **recommendation service** will be available which will suggest articles with similar content.
+ 
 
-## Dev
+# October 2019
+ 
+## This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.
 
-Run `npm run make` to update the CSS.
-
-
-## License
-
-MIT © [Sindre Sorhus](https://sindresorhus.com)
+After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
