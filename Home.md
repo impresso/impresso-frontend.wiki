@@ -1,4 +1,5 @@
-# February 2019: Alpha release 
+# February 2019: Alpha release
+
 **The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
 Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release. 
@@ -7,58 +8,88 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 Below you will find a short overview of what to expect from this release:
 
+
 ## Corpus
+
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
+
 ## Named entities mentions
+
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
 
+
 ## Topic models
+
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
- 
+
+
 ## Collections
- 
+
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
-## Known bugs or imperfections:
+### Known bugs or imperfections:
 
 * highlighting does not always work, we are working on it
 
+
+
 # April 2019: Beta release  
+
 **This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
- 
+
+
 ## Corpus
+
 We will add the **Luxembourgish newspaper** collections to the corpus. Additional **metadata** will be added to allow better filtering.
 
+
 ## Named entities
+
 Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page **which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
+
 ## Collections and queries
+
 You will be able to **tag articles** in your collections and use those tags to retrieve subsets of your articles across collections.
- 
+
+
+
 # June 2019: Public release
+
 **For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland and the German-speaking community of Belgium to the corpus.**
- 
+
+
 ## Corpus
+
 We will add more newspapers from Switzerland (**Schweizerisches Wirtschaftsarchiv, Bundesblatt**) together with the newspaper from the German-speaking community of **Belgium** to the corpus.
 
+
 ## Search
+
 We will add a **visual search** function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
 
 You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as so-called **recipes**: examples for advanced searches that you can easily adapt for your own purposes.
 
+
 ## Text reuse
+
 You will be able to **search for recurrent text segments** throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
+
 ## Collections
+
 We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
+
 ## Recommendations
+
 A first **recommendation service** will be available which will suggest articles with similar content.
- 
+
+
 
 # October 2019
- 
-## This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.
+
+**This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.**
 
 After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
