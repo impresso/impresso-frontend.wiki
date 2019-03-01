@@ -4,7 +4,7 @@
 
 Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, corpus, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release.
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._______  
+_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know.__
 
 
 ## Here a list of known issues
