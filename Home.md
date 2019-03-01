@@ -17,7 +17,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 * Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
 
 
-##And here an overview of what to expect from this release:
+## And here an overview of what to expect from this release:
 
 
 ### Corpus
