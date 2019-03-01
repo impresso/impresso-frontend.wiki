@@ -128,7 +128,7 @@ We will add a tool for the **visual comparison of collections** which will help 
 
 ### Post-OCR corrections
 
-Postprocessing the original OCR output can lead to **dramatic improvements in quality of character recognition**. This in turn will improve the quality of keyword searches, named entity recognition and will also deliver more legible text.
+Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to sometimes dramatic improvements in the quality of character recognition. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
 
 
 
