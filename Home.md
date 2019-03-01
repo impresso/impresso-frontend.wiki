@@ -17,7 +17,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 * Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
 
 
-## And here an overview of what to expect from this release:
+## And here an overview of what to expect from this release
 
 
 ### Corpus
@@ -27,12 +27,12 @@ For this first release we focused on adding **Swiss newspapers** to the corpus. 
 
 ### Named entities mentions
 
-Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. We explained named entity recognition a bit further here: [ Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html).
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. We explained named entity recognition a bit further here: _[ Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)_.
 
 
 ### Topic models
 
-Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. We explain a bit more here: _[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)_
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. We explain a bit more here: _[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)_.
 
 
 ### Collections
@@ -93,7 +93,7 @@ You will be able to **search for recurrent text segments** throughout the corpus
 
 We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
-Post-OCR corrections
+### Post-OCR corrections
 
 Postprocessing the original OCR output can lead to dramatic improvements in quality of character recognition. This in turn will improve the quality of keyword searches, named entity recognition and will also deliver more legible text.
 
@@ -129,6 +129,6 @@ We will plan to automatically identify visually distinctive content types. This 
 You will be able to **tag articles** in your collections and use those tags to retrieve subsets of your articles across collections.
 
 
+<br>
 
-
-After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
+_After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests._
