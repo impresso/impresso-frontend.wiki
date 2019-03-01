@@ -108,10 +108,6 @@ The models used to extract entities will be evaluated against a ground truth whi
 A first **recommendation service** will be available which will suggest articles with similar content.
 
 <br>
-
-<br>
-<br>
-<br>
 <br>
 <br>
 
