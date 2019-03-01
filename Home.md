@@ -29,6 +29,22 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 
 For this first release we focused on adding **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
+### Search
+
+
+Start your query with the search box by typing a first keyword and press enter. To add more keywords, repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
+
+Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below.
+
+You can limit date ranges in your search in two ways: 
+On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
+On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
+
+You can limit the scope of the query to one newspaper title. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box, 
+
+To expand again the scope to all newspaper titles, delete the selection by clicking on the cross in the box (??)
+
+To start a new search, click on “Clear” at the bottom of the search panel to erase all filters you have set so far.
 
 
 ### Named entities mentions
@@ -45,7 +61,10 @@ Put very simply, topic models allow us to automatically identify articles which 
 
 ### Collections
 
-Collections let you **store and organize articles**. You are now able to add articles to your own collections.
+Collections let you **store and organize articles**. You are now able to add articles to your own collections. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+
+To add several articles : on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
+
 
 
 
