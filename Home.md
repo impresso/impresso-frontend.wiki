@@ -2,7 +2,7 @@
 
 The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.
 
-Beware however that this is our very first release and that things can still a bit rough around the edges. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
+Beware however that this is our very first release and that things can **still a bit rough around the edges**. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
 
 
 ## Here a list of known issues
@@ -15,7 +15,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 
 
 
-## And here an overview of what to expect from this release
+## What you can expect from this release
 
 ### Corpus
 
