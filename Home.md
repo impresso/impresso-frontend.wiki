@@ -1,10 +1,13 @@
 # February 2019: Alpha release
 
-**The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
+The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.
 
-Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, corpus, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release.
+Beware however that this is our very first release and that things can still a bit rough around the edges. **Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly** until the next release.
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
+Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here: 
+
+
+_Have you noticed something wrong or irritating in the interface? Let us know! You can use the email icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
 
 
 ## Here a list of known issues
@@ -17,19 +20,19 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 **Below you will find a short overview of what to expect from this release:**
 
 
-## Corpus
+### Corpus
 
 For this first release we focused on adding **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
 
 ## Named entities mentions
 
-Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. We explained named entity recognition a bit further [ Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html).
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. We explained named entity recognition a bit further here: [ Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html).
 
 
 ## Topic models
 
-Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)_
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. We explain a bit more here: _[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)_
 
 
 ## Collections
