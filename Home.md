@@ -5,7 +5,7 @@ The alpha release of the impresso interface contains all the important features 
 Beware however that this is our very first release and that things can **still a bit rough around the edges**. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
 
 
-## Here a list of known issues
+## Known issues
 * OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
 * English appears as a language option: caused by very poor OCR which mislead the language recognition
 * Some articles have no text: under investigation
