@@ -4,7 +4,7 @@ The alpha release of the impresso interface contains all the important features 
 
 Beware however that this is our very first release and that things can still a bit rough around the edges. **Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly** until the next release.
 
-Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here: 
+**Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here: **
 
 
 
