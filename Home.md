@@ -4,13 +4,7 @@ The alpha release of the impresso interface contains all the important features 
 
 Beware however that this is our very first release and that things can still a bit rough around the edges. **Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly** until the next release.
 
-**Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here. Click here to learn how to run advanced searches, explore topic models and create collections:**
-
-
-
 _Have you noticed something wrong or irritating in the interface? Let us know! You can use the icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
-
-
 
 
 ## Here a list of known issues
@@ -23,7 +17,6 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 
 
 ## And here an overview of what to expect from this release
-
 
 ### Corpus
 
