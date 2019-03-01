@@ -1,4 +1,4 @@
-# February 2019: Alpha release
+# March 2019: Alpha release
 
 The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.
 
@@ -8,7 +8,7 @@ Beware however that this is our very first release and that things can still a b
 
 
 
-_Have you noticed something wrong or irritating in the interface? Let us know! You can use the email icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
+_Have you noticed something wrong or irritating in the interface? Let us know! You can use the icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
 
 
 
