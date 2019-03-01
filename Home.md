@@ -2,9 +2,7 @@
 
 The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.
 
-Beware however that this is our very first release and that things can still a bit rough around the edges. **Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly** until the next release.
-
-_Have you noticed something wrong or irritating in the interface? Let us know! You can use the icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
+Beware however that this is our very first release and that things can still a bit rough around the edges. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
 
 
 ## Here a list of known issues
@@ -13,6 +11,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 * Some articles have no text: under investigation
 * Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
 
+_Have you noticed something wrong or irritating in the interface? Let us know! You can use the icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
 
 
 
