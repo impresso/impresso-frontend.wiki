@@ -4,7 +4,7 @@ The alpha release of the impresso interface contains all the important features 
 
 Beware however that this is our very first release and that things can still a bit rough around the edges. **Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly** until the next release.
 
-**Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here:**
+**Not everything is self-explantory. To help you start out we prepared a small number of “recipes”, brief instructions for things to try out in the interface which you will find here. Click here to learn how to run advanced searches, explore topic models and create collections:**
 
 
 
@@ -67,7 +67,7 @@ We will add the **Luxembourgish newspaper** collections to the corpus. Additiona
 
 ### Named entities
 
-Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page **which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
+Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 
 
@@ -118,7 +118,7 @@ We will add a tool for the **visual comparison of collections** which will help 
 
 ### Post-OCR corrections
 
-Postprocessing the original OCR output can lead to dramatic improvements in quality of character recognition. This in turn will improve the quality of keyword searches, named entity recognition and will also deliver more legible text.
+Postprocessing the original OCR output can lead to **dramatic improvements in quality of character recognition**. This in turn will improve the quality of keyword searches, named entity recognition and will also deliver more legible text.
 
 
 
@@ -151,7 +151,7 @@ We will add a **visual search** function based on an index of all images in the 
 
 ### Article type distinction
 
-We will plan to automatically identify visually distinctive content types. This will allow you to search - for example - only for mastheads, weather reports, crosswords or stock exchange listings. 
+We will plan to automatically **identify visually distinctive content types**. This will allow you to search - for example - only for mastheads, weather reports, crosswords or stock exchange listings. 
 
 
 
