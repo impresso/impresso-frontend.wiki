@@ -10,7 +10,7 @@ Not everything is self-explantory. To help you start out we prepared a small num
 _Have you noticed something wrong or irritating in the interface? Let us know! You can use the email icon in the lower right of the interface, email us directly at info@impresso-project.ch or contact us via our [Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)._
 
 
-### Here a list of known issues
+## Here a list of known issues
 * OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
 * English appears as a language option: caused by very poor OCR which mislead the language recognition
 * Some articles have no text: under investigation
@@ -20,7 +20,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 **Below you will find a short overview of what to expect from this release:**
 
 
-#### Corpus
+### Corpus
 
 For this first release we focused on adding **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
