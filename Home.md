@@ -4,7 +4,8 @@
 
 Beware however that this is our very first release and that things can still a bit **rough around the edges**. Interface features, corpus, topic models and named entities have not yet reached their final shape, **quality will improve significantly** until the next release.
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
+_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._  
+
 
 ## Here a list of known issues
 * OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
