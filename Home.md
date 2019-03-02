@@ -12,7 +12,7 @@ Beware however that this is our very first release and that things can **still a
 * Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
 * The interface is tested with Firefox and Chrome, Safari may cause problems
 
-_Have you noticed something wrong or irritating in the interface? Let us know! You can use the *feedback icon* in the lower right of the interface, *email us directly at [info@impresso-project.ch](mailto:info@impresso-project.ch)* or contact us via our *[Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)*.
+_Have you noticed something wrong or irritating in the interface? Let us know! You can use the *feedback icon* in the lower right of the interface, *email us directly at [info@impresso-project.ch](mailto:info@impresso-project.ch)* or contact us via our *[Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)*._
 
 
 
