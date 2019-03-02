@@ -49,7 +49,7 @@ Collections let you **store and organize articles**. You are now able to add art
 To add several articles : on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections. Click on you username in the top right corner to get an overview of your collections.
 
 
-## Known issues
+### Known issues
 * OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
 * English appears as a language option: caused by very poor OCR which mislead the language recognition
 * Some articles have no text: under investigation
