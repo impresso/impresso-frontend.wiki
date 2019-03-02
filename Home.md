@@ -50,7 +50,7 @@ To add several articles : on the side of the article list, notice the boxes that
 
 
 ### Known issues
-* OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
+* OCR quality is still low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
 * English appears as a language option: caused by very poor OCR which mislead the language recognition
 * Some articles have no text: under investigation
 * Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
