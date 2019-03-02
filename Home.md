@@ -4,14 +4,6 @@ The alpha release of the impresso interface contains all the important features 
 
 Beware however that this is our very first release and that things can **still a bit rough around the edges**. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
 
-
-## Known issues
-* OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
-* English appears as a language option: caused by very poor OCR which mislead the language recognition
-* Some articles have no text: under investigation
-* Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
-* The interface is tested with Firefox and Chrome, Safari may cause problems
-
 _Have you noticed something wrong or irritating in the interface? Let us know! You can use the **feedback icon** in the lower right of the interface, **email us directly at [info@impresso-project.ch](mailto:info@impresso-project.ch)** or contact us via our **[Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)**._
 
 
@@ -57,6 +49,12 @@ Collections let you **store and organize articles**. You are now able to add art
 To add several articles : on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections. Click on you username in the top right corner to get an overview of your collections.
 
 
+## Known issues
+* OCR quality is low: Post-OCR correction has not yet been implemented, what we see is the current state of affairs and pure output from OCR software
+* English appears as a language option: caused by very poor OCR which mislead the language recognition
+* Some articles have no text: under investigation
+* Blue overlays are sometimes off: Coordinates for article and word boundaries need to be fixed
+* The interface is tested with Firefox and Chrome, Safari may cause problems
 
 
 
