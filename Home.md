@@ -16,7 +16,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 
 
 
-## What you can expect from this release
+## What to expect from this release
 
 ### Corpus
 
