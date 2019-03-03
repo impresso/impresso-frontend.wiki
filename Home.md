@@ -4,7 +4,7 @@ The alpha release of the impresso interface contains all the important features 
 
 Beware however that this is our very first release and that things can **still a bit rough around the edges**. Interface features, corpus, topic models and named entities are all still incomplete and have not yet reached their final shape, quality will improve significantly until the next release.
 
-_Have you noticed something wrong or irritating in the interface? Let us know! You can use the **feedback icon** in the lower right of the interface, **email us directly at [info@impresso-project.ch](mailto:info@impresso-project.ch)** or contact us via our **[Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)**. We list some known issues below._
+_Have you noticed something wrong or irritating in the interface? Let us know! You can use the **feedback icon** in the lower right of the interface, **email us directly at [info@impresso-project.ch](mailto:info@impresso-project.ch)** or contact us via our **[Slack channel](https://join.slack.com/t/impresso-community/shared_invite/enQtNTQ5MzEzNTk3MTY5LWM5NDMxOTFiOWM2OTAzY2ZjYmM2MjQ2``YzU5OTkwN2Y0NWRmNDRjY2UxMzcyYTVmOWRjN2RiMGM3OWQ2NmZmMjQ)**. We list some known issues below._
 
 
 
@@ -12,7 +12,7 @@ _Have you noticed something wrong or irritating in the interface? Let us know! Y
 
 ### Corpus
 
-For this first release we focused on adding **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
+For this first release we focused on adding **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release. This release shows the original uncorrected text material received from the archives.
 
 ### Search
 
