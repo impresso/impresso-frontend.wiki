@@ -26,7 +26,7 @@ Below you will find a short overview of what to expect from this release:
 
 ### Search
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="220" align="left"/>
 
 Start your query with the search box by typing a first keyword (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
@@ -64,7 +64,7 @@ For this first release we focused on adding a first set **Swiss newspapers** to 
 
 ### Named entities mentions
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="180" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="220" align="left"/>
 
 
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
@@ -75,7 +75,7 @@ _To learn more about named entities, take a look at our blog post "[ Named entit
 
 ### Topic models
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="180" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="220" align="left"/>
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 _To learn more about topic modeling, take a look at our blog post "[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)"._
@@ -88,7 +88,7 @@ _To learn more about topic modeling, take a look at our blog post "[ About Topic
 
 ### Collections
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
 Collections let you store and organize articles. You are now able to **add articles to your own collections**. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
