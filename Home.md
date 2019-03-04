@@ -10,7 +10,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 Below you will find a short overview of what to expect from this release:
 
 ## Search
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/search.png" width="150" align="left">
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/search.png" width="180" align="left">
 Start your query with the search box by typing a first keyword (“paris” or “paris/texas”) and press enter. To add another keyword (“france”), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
 
@@ -25,23 +25,23 @@ To expand again the scope to all newspaper titles, delete the selection by click
 To start a new search, click on “Clear” at the bottom of the search panel to erase all filters you have set so far.
 
 ## Corpus
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/newspapers.png" width="150" align="left">
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/newspapers.png" width="180" align="left">
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
 
 ## Named entities mentions
 
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="150" align="left">
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="180" align="left">
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
 
 
 ## Topic models
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/topicmodels.png" width="150" align="left">
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/topicmodels.png" width="180" align="left">
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
 
 
 ## Collections
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/collections.png" width="150" align="left">
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/collections.png" width="180" align="left">
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
 ### Known bugs or imperfections:
