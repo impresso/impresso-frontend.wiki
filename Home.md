@@ -6,6 +6,7 @@
 
 **Beware however that this is our very first release and that things can still be a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
 
+## Below a short overview of what to expect from this and the forthcoming beta and public releases
 <br>
 <br>
 
@@ -28,8 +29,6 @@ A list of things which are already under investigation:
 _Have you noticed something wrong or irritating in the interface? Please email us at **<info@impresso-project.ch>**, use the **Feedback Button** on the lower right or use the **[impresso community Slack channel](https://impresso-community.slack.com)** to let us know._
 
 <br>
-
-## Here a short overview of what to expect from this and the forthcoming beta and public releases:
 
 <br>
 
