@@ -16,12 +16,12 @@ Below you will find a short overview of what to expect from this release:
 Start your query with the search box by typing a first keyword (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
 
+<br>
+<br>
+
 You can limit date ranges in your search in two ways: 
 * On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
 * On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
-
-  
-  
 
 You can limit the scope of the query to one newspaper title. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box, 
 
@@ -33,6 +33,11 @@ To start a new search, click on “Clear” at the bottom of the search panel to
 <img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/newspapers.png" width="180" align="left">
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
+<br>
+<br>
+<br>
+<br>
+<br>
 ## Named entities mentions
 
 <img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="180" align="left">
