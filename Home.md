@@ -104,20 +104,28 @@ To add several articles: on the side of the article list, notice the boxes that 
 <br><br>
 **This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
 
+<br>
 
 ### Corpus
 <br>
 We will add the **Luxembourgish newspaper** collections to the corpus. Additional **metadata** will be added to allow better filtering.
 
+<br>
+<br>
 
 ### Named entities
 <br>
 Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
+<br>
+<br>
+
 ### OCR quality assessment
 <br>
 We will add an estimate of the quality of the OCR per article which allows to identify search problems related to poor OCR.
 
+<br>
+<br>
 
 ### Collections and queries
 <br>
