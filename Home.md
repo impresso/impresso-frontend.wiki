@@ -27,7 +27,9 @@ To expand again the scope to all newspaper titles, delete the selection by click
 To start a new search, click on “Clear” at the bottom of the search panel to erase all filters you have set so far.
 
 ## Corpus
+
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="180" align="left"/>
+
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
 
@@ -40,7 +42,7 @@ Named entities are **automatically detected** names of **persons and locations**
 
 ## Topic models
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="180" align="left"/>
-Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
 
 <br>
 <br>
@@ -73,7 +75,7 @@ We will add the **Luxembourgish newspaper** collections to the corpus. Additiona
 
 ## Named entities
 
-Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page **which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
+Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 
 ## Collections and queries
