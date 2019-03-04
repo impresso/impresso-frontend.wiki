@@ -14,6 +14,7 @@ _Here is what you can expect from this and the forthcoming beta and public relea
 ### Known issues
 
 <br>
+
 _Have you noticed something wrong or irritating in the interface? Please email us at **<info@impresso-project.ch>**, use the **Feedback Button** on the lower right or use the **[impresso community Slack channel](https://impresso-community.slack.com)** to let us know._
 
 <br>
