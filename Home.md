@@ -6,7 +6,8 @@ The alpha release of the impresso interface contains **the basic features** you 
 
 Beware however that this is our very first release and that things can still be a bit rough around the edges. **Interface features, topic models and named entities have not yet reached their final shape, quality will improve significantly** until the next release.
 
-## Here a short overview of what to expect from this and the forthcoming beta and public releases
+_Here is what you can expect from this and the forthcoming beta and public releases:_
+
 <br>
 <br>
 
