@@ -8,6 +8,7 @@
 <br>
 
 ### Known issues
+
 <br>
 
 * highlighting does not always work, we are working on it
@@ -131,7 +132,9 @@ We will add the **Luxembourgish newspaper collections** to the corpus. Additiona
 <br>
 
 ### Named entities
+
 <br>
+
 **Named entities will be disambiguated**, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 <br>
@@ -139,13 +142,16 @@ We will add the **Luxembourgish newspaper collections** to the corpus. Additiona
 
 ### OCR quality assessment
 <br>
-We will add an estimate of the quality of the OCR per article which allows to identify search problems related to poor OCR.
+
+We will add an **estimate of the quality of the OCR** per article which allows to identify search problems related to poor OCR.
 
 <br>
 <br>
 
 ### Collections and queries
+
 <br>
+
 You will be able to save your queries.
 
 
@@ -154,81 +160,120 @@ You will be able to save your queries.
 
 # June 2019: Public release
 <br>
-For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.
+
+**For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.**
 
 <br><br>
 
 ### Corpus
 <br>
-We will add more newspapers/periodocals from Switzerland among them Schweizerisches Wirtschaftsarchiv and Bundesblatt.
+
+We will add more newspapers/periodocals from Switzerland among them **Schweizerisches Wirtschaftsarchiv and Bundesblatt**.
 
 
 <br><br>
 
 
 ### Search
+
 <br>
-You will now receive suggestions for your search queries to improve your results. We will have a help page with additional information about the interface in place as well as more recipes: examples for advanced searches that you can easily adapt for your own purposes.
+
+You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as more **recipes: examples for advanced searches** that you can easily adapt for your own purposes.
 
 <br><br>
 
 ### Text reuse
+
 <br>
-You will be able to search for recurrent text segments throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
+
+You will be able to **search for recurrent text segments throughout the corpus**. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
 <br><br>
 
 ### Post-OCR Corrections
+
 <br>
-Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to sometimes dramatic improvements in the quality of character recognition. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
+
+Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to **sometimes dramatic improvements in the quality of character recognition**. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
 
 <br>
 <br>
 
 ### Evaluation and confidence scores for named entity recognition
+
 <br>
-The models used to extract entities will be evaluated against a ground truth which will cover several newspapers and 20 time periods. This will tell us how well entity recognition works. We will attempt to add confidence scores for each extracted entity mention in the interface.
+
+The models used to extract entities will be evaluated against a ground truth which will cover several newspapers and 20 time periods. This will help us **assess the quality of entity recognition**. We will attempt to add confidence scores for each extracted entity mention in the interface.
 
 <br>
 <br>
 
 
 ### Collections
+
 <br>
-We will add a tool for the visual comparison of collections which will help you to detect where two collections overlap and differ.
+
+We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
 <br><br>
 
 ### Recommendations
+
 <br>
-A first recommendation service will be available which will suggest articles with similar content.
+
+A first recommendation service will be available which will **suggest articles with similar content**.
 
 <br><br><br><br>
 
 # October 2019
+
 <br>
-This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.
+
+**This release will add tools which allow you to track semantic shifts of words over time by taking into account how their word-neighbors change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.**
 
 <br>
 <br>
+
 ### Search
+
 <br>
-We will add a visual search function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
+
+We will add a **visual search function** based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
 
 <br>
 <br>
 
 ### Collections and queries
+
 <br>
-You will be able to tag articles in your collections and use those tags to retrieve subsets of your articles across collections.
+
+You will be able to **tag articles in your collections** and use those tags to retrieve subsets of your articles across collections.
 
 <br>
 <br>
 
 
 ### Article type distinction
+
 <br>
-We will plan to automatically identify visually distinctive content types. This will allow you to search - for example - only for mastheads, weather reports, crosswords or stock exchange listings. 
+
+We will plan to **automatically identify visually distinctive content types**. This will allow you to search - for example - only for mastheads, weather reports, crosswords or stock exchange listings. 
+
+<br>
+<br>
+
 
 
 After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
+
+
+<br>
+<br>
+<br>
+
+
+<br>
+
+<br>
+
+
