@@ -14,7 +14,7 @@
 <br>
 
 A list of things which are already under investigation:
-* some article have no text, this is a data problem
+* some article appear to have no text associated to them
 * coordinates for blue highlights for articles in a page are sometimes off
 * yellow highlights for searched keywords in a page do not always work
 * we display raw OCR output without any postprocessing whatsoever; future releases will show improvement
