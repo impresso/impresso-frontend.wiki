@@ -10,6 +10,8 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 Below you will find a short overview of what to expect from this release:
 
+<br>
+
 ### Search
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180" align="left"/>
 
@@ -26,38 +28,56 @@ To expand again the scope to all newspaper titles, delete the selection by click
 
 To start a new search, click on “Clear” at the bottom of the search panel to erase all filters you have set so far.
 
-## Corpus
+
+<br>
+<br>
+
+### Corpus
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="180" align="left"/>
 
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
 
-## Named entities mentions
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Named entities mentions
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="180" align="left"/>
 
 
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
 
+<br>
+<br>
 
-## Topic models
+### Topic models
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="180" align="left"/>
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
 
 <br>
 <br>
 <br>
-<br>
 
 
-## Collections
+
+### Collections
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left"/>
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
 <br>
 <br>
 
-## Known bugs or imperfections:
+<br>
+<br>
+
+### Known bugs or imperfections:
 
 * highlighting does not always work, we are working on it
 
