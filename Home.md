@@ -72,6 +72,8 @@ _To learn more about named entities, take a look at our blog post "[ Named entit
 
 <br>
 <br><br><br>
+<br>
+<br>
 
 ### Topic models
 <br>
@@ -98,7 +100,9 @@ To add several articles: on the side of the article list, notice the boxes that 
 
 <br>
 <br>
-
+<br>
+<br><br>
+<br>
 
 # April 2019: Beta release  
 <br><br>
