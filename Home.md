@@ -17,8 +17,8 @@ For this first release we focused on adding our **Swiss newspapers** to the corp
 
 ## Named entities mentions
 
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="150">
-> Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
+<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="150" align="right">
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. See corresponding blog post (?)
 
 
 ## Topic models
