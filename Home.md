@@ -4,7 +4,8 @@
 
 **Beware however that this is our very first release and that things can still a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
+<br>
+<br>
 
 ### Known issues
 <br>
@@ -15,7 +16,8 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 * newspaper metadata is still incomplete
 * date range filtering will be improved
 
-
+<br>
+_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
 
 <br>
 <br>
@@ -95,7 +97,7 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
 
-Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organize articles. You are now able to **add articles to your own collections**. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
@@ -110,20 +112,20 @@ To add several articles: on the side of the article list, notice the boxes that 
 
 # April 2019: Beta release  
 <br><br>
-This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.
+**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
 
 <br>
 
 ### Corpus
 <br>
-We will add the Luxembourgish newspaper collections to the corpus. Additional metadata will be added to allow better filtering.
+We will add the **Luxembourgish newspaper collections** to the corpus. Additional metadata will be added to allow better filtering.
 
 <br>
 <br>
 
 ### Named entities
 <br>
-Named entities will now be disambiguated, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an entity page which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
+**Named entities will be disambiguated**, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 <br>
 <br>
