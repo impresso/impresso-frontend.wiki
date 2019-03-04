@@ -90,11 +90,12 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 
 
 
+
 ### Collections
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
 
-Collections let you store and organize articles. You are now able to **add articles to your own collections**. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
@@ -109,20 +110,20 @@ To add several articles: on the side of the article list, notice the boxes that 
 
 # April 2019: Beta release  
 <br><br>
-**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
+This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.
 
 <br>
 
 ### Corpus
 <br>
-We will add the **Luxembourgish newspaper** collections to the corpus. Additional **metadata** will be added to allow better filtering.
+We will add the Luxembourgish newspaper collections to the corpus. Additional metadata will be added to allow better filtering.
 
 <br>
 <br>
 
 ### Named entities
 <br>
-Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
+Named entities will now be disambiguated, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an entity page which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 <br>
 <br>
@@ -144,13 +145,13 @@ You will be able to save your queries.
 
 # June 2019: Public release
 <br>
-**For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.**
+For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.
 
 <br><br>
 
 ### Corpus
 <br>
-We will add more newspapers/periodocals from Switzerland among them **Schweizerisches Wirtschaftsarchiv** and** Bundesblatt**.
+We will add more newspapers/periodocals from Switzerland among them Schweizerisches Wirtschaftsarchiv and Bundesblatt.
 
 
 <br><br>
@@ -158,19 +159,19 @@ We will add more newspapers/periodocals from Switzerland among them **Schweizeri
 
 ### Search
 <br>
-You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as more **recipes**: examples for advanced searches that you can easily adapt for your own purposes.
+You will now receive suggestions for your search queries to improve your results. We will have a help page with additional information about the interface in place as well as more recipes: examples for advanced searches that you can easily adapt for your own purposes.
 
 <br><br>
 
 ### Text reuse
 <br>
-You will be able to **search for recurrent text segments** throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
+You will be able to search for recurrent text segments throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
 <br><br>
 
 ### Post-OCR Corrections
 <br>
-Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to **sometimes dramatic improvements in the quality of character recognition**. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
+Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to sometimes dramatic improvements in the quality of character recognition. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
 
 <br>
 <br>
@@ -185,25 +186,25 @@ The models used to extract entities will be evaluated against a ground truth whi
 
 ### Collections
 <br>
-We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
+We will add a tool for the visual comparison of collections which will help you to detect where two collections overlap and differ.
 
 <br><br>
 
 ### Recommendations
 <br>
-A first **recommendation service** will be available which will suggest articles with similar content.
+A first recommendation service will be available which will suggest articles with similar content.
 
 <br><br><br><br>
 
 # October 2019
 <br>
-**This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.**
+This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.
 
 <br>
 <br>
 ### Search
 <br>
-We will add a **visual search** function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
+We will add a visual search function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
 
 <br>
 <br>
