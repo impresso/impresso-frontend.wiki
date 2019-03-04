@@ -6,7 +6,7 @@
 
 **Beware however that this is our very first release and that things can still be a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
 
-## Below a short overview of what to expect from this and the forthcoming beta and public releases
+## Here a short overview of what to expect from this and the forthcoming beta and public releases
 <br>
 <br>
 
