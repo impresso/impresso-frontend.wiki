@@ -18,6 +18,7 @@ Change the scope of the query with the filters and validate the choice of the fi
 
 <br>
 <br>
+<br>
 
 You can limit date ranges in your search in two ways: 
 * On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
@@ -36,7 +37,10 @@ For this first release we focused on adding our **Swiss newspapers** to the corp
 <br>
 <br>
 <br>
+<br><br>
 <br>
+
+
 <br>
 ## Named entities mentions
 
