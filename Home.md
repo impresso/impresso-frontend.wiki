@@ -12,6 +12,7 @@
 ### Known issues
 
 <br>
+
 A list of things which are already under investigation:
 * some article have no text, this is a data problem
 * highlighting does not always work
