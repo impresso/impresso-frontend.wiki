@@ -6,7 +6,15 @@ Beware however that this is our very first release and that things can still a b
 
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
 
+### Known issues:
+<br>
+* highlighting does not always work, we are working on it
+* the interface is optimized for Firefox and Chrome, Safari may cause issues
 
+
+
+<br>
+<br>
 
 Below you will find a short overview of what to expect from this release:
 
@@ -83,11 +91,6 @@ Collections let you **store and organize articles**. You are now able to add art
 <br>
 <br>
 
-### Known issues:
-<br>
-* highlighting does not always work, we are working on it
-
-<br><br><br><br>
 
 # April 2019: Beta release  
 <br><br>
