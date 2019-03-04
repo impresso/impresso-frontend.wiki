@@ -1,4 +1,4 @@
-# February 2019: Alpha release
+# March 2019: Alpha release
 
 **The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
@@ -11,7 +11,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 Below you will find a short overview of what to expect from this release:
 
 ## Search
-<img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180" align="left"\>
+<img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180" align="left"/>
 
 Start your query with the search box by typing a first keyword (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
