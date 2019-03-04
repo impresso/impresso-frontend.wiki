@@ -84,7 +84,10 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="220" align="left"/>
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
+
 <br>
+<br>
+
 _To learn more about topic modeling, take a look at our blog post **[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)**._
 
 <br>
@@ -113,12 +116,15 @@ To add several articles: on the side of the article list, notice the boxes that 
 
 # April 2019: Beta release  
 <br><br>
+
 **This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
 
 <br>
 
 ### Corpus
+
 <br>
+
 We will add the **Luxembourgish newspaper collections** to the corpus. Additional metadata will be added to allow better filtering.
 
 <br>
