@@ -31,12 +31,6 @@ To start a new search, click on “Clear” at the bottom of the search panel to
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
 <br>
-<br>
-<br>
-<br><br>
-<br>
-
-
 </br>
 ## Named entities mentions
 
