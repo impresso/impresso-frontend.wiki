@@ -19,7 +19,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 <br>
 
-A list of things which are already under investigation:
+And here a list of things which are already under investigation:
 * some article appear to have no text associated to them
 * coordinates for blue highlights for articles in a page are sometimes off
 * yellow highlights for searched keywords in a page do not always work
