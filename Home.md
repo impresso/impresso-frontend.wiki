@@ -57,7 +57,7 @@ Put very simply, topic models allow us to automatically identify articles which 
 
 
 ## Collections
-<img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/collections.png" width="180" align="left">
+<img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left">
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
 ### Known bugs or imperfections:
