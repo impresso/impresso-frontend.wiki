@@ -108,7 +108,7 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
 
-Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use _**Add to collection**_ and here, define the name of the collection by typing it and clicking on _**Create new**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use _**Add to Collection**_ and here, define the name of the collection by typing it and clicking on _**Create New**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
