@@ -72,7 +72,9 @@ For this first release we focused on adding a first set **Swiss newspapers** to 
 
 
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
+
 <br>
+
 _To learn more about named entities, take a look at our blog post **[ Named entity processing in a nutshell](https://impresso-project.ch/news/2018/06/12/tradingzone-ner.html)**._
 
 <br>
@@ -86,7 +88,6 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 
-<br>
 <br>
 
 _To learn more about topic modeling, take a look at our blog post **[ About Topic Modeling on historical newspapers](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html)**._
@@ -112,7 +113,8 @@ To add several articles: on the side of the article list, notice the boxes that 
 <br>
 <br>
 <br>
-<br><br>
+<br>
+<br>
 <br>
 
 # April 2019: Beta release  
@@ -152,7 +154,7 @@ We will add an **estimate of the quality of the OCR** per article which allows t
 
 <br>
 
-You will be able to save your queries.
+You will be able to **save your queries**.
 
 
 <br><br><br><br>
@@ -163,7 +165,8 @@ You will be able to save your queries.
 
 **For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.**
 
-<br><br>
+<br>
+<br>
 
 ### Corpus
 <br>
@@ -171,7 +174,8 @@ You will be able to save your queries.
 We will add more newspapers/periodocals from Switzerland among them **Schweizerisches Wirtschaftsarchiv and Bundesblatt**.
 
 
-<br><br>
+<br>
+<br>
 
 
 ### Search
@@ -180,7 +184,8 @@ We will add more newspapers/periodocals from Switzerland among them **Schweizeri
 
 You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as more **recipes: examples for advanced searches** that you can easily adapt for your own purposes.
 
-<br><br>
+<br>
+<br>
 
 ### Text reuse
 
@@ -188,7 +193,8 @@ You will now receive **suggestions for your search queries** to improve your res
 
 You will be able to **search for recurrent text segments throughout the corpus**. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
-<br><br>
+<br>
+<br>
 
 ### Post-OCR Corrections
 
@@ -215,7 +221,8 @@ The models used to extract entities will be evaluated against a ground truth whi
 
 We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
-<br><br>
+<br>
+<br>
 
 ### Recommendations
 
@@ -264,7 +271,7 @@ We will plan to **automatically identify visually distinctive content types**. T
 
 
 
-After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
+**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.**
 
 
 <br>
