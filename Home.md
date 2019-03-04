@@ -52,10 +52,18 @@ Named entities are **automatically detected** names of **persons and locations**
 <img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="180" align="left"/>
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also use topic models as filters to narrow down search results. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start._
 
+<br>
+<br>
+<br>
+<br>
+
 
 ## Collections
 <img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left"/>
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
+
+<br>
+<br>
 
 ## Known bugs or imperfections:
 
