@@ -1,5 +1,7 @@
 # March 2019: Alpha release
 
+<br>
+
 **The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
 **Beware however that this is our very first release and that things can still a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
@@ -118,7 +120,7 @@ To add several articles: on the side of the article list, notice the boxes that 
 <br>
 
 # April 2019: Beta release  
-<br><br>
+<br>
 
 **This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
 
