@@ -41,8 +41,8 @@ Start your query with the search box by typing a first **keyword** (for example 
 Change the scope of the query with the **filters** and validate the choice of the filters by clicking the “Search” button below. 
 
 You can limit **date ranges** in your search in two ways: 
-* On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
-* On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
+   - On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
+   - On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
 
 You can limit the scope of the query to **one newspaper title or to front pages** only. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box.
 
