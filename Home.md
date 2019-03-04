@@ -14,7 +14,7 @@ Below you will find a short overview of what to expect from this release:
 
 ### Search
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="180" />
 
 Start your query with the search box by typing a first keyword (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
@@ -34,7 +34,7 @@ To start a new search, click on “Clear” at the bottom of the search panel to
 <br>
 
 ### Corpus
-
+<br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="220" align="left"/>
 
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
@@ -51,6 +51,7 @@ For this first release we focused on adding our **Swiss newspapers** to the corp
 <br><br><br>
 
 ### Named entities mentions
+<br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="180" align="left"/>
 
 
@@ -60,6 +61,7 @@ Named entities are **automatically detected** names of **persons and locations**
 <br><br><br>
 
 ### Topic models
+<br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="180" align="left"/>
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. _Make sure to read this blog post about topic modeling before you start.
@@ -71,6 +73,7 @@ Put very simply, topic models allow us to automatically identify articles which 
 
 
 ### Collections
+<br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left"/>
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
@@ -81,67 +84,77 @@ Collections let you **store and organize articles**. You are now able to add art
 <br>
 
 ### Known bugs:
-
+<br>
 * highlighting does not always work, we are working on it
 
 <br><br><br><br>
 
 # April 2019: Beta release  
-
+<br><br>
 **This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
 
 
 ## Corpus
-
+<br>
 We will add the **Luxembourgish newspaper** collections to the corpus. Additional **metadata** will be added to allow better filtering.
 
 
 ## Named entities
-
+<br>
 Named entities will now be disambiguated, this means that you will now be able to distinguish between **Paris (France) vs. Paris (Texas)**. We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 
 ## Collections and queries
-
+<br>
 You will be able to **tag articles** in your collections and use those tags to retrieve subsets of your articles across collections.
 
 
+<br><br><br><br>
+
 
 # June 2019: Public release
-
+<br>
 **For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland and the German-speaking community of Belgium to the corpus.**
 
+<br><br>
 
 ## Corpus
-
+<br>
 We will add more newspapers from Switzerland (**Schweizerisches Wirtschaftsarchiv, Bundesblatt**) together with the newspaper from the German-speaking community of **Belgium** to the corpus.
 
 
-## Search
+<br><br>
 
+
+## Search
+<br>
 We will add a **visual search** function based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
 
 You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as so-called **recipes**: examples for advanced searches that you can easily adapt for your own purposes.
 
+<br><br>
 
 ## Text reuse
-
+<br>
 You will be able to **search for recurrent text segments** throughout the corpus. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
+
+<br><br>
 
 
 ## Collections
-
+<br>
 We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
+<br><br>
 
 ## Recommendations
-
+<br>
 A first **recommendation service** will be available which will suggest articles with similar content.
 
-
+<br><br><br><br>
 
 # October 2019
-
+<br>
 **This release will add tools which allow you to track semantic shifts of words over time by taking into account how their _word-neighbors_ change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.**
 
 After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.
