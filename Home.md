@@ -21,7 +21,7 @@
 
 <br>
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
+_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch>, use the button on the lower right or use our Slack channel to let us know._
 
 <br>
 <br>
@@ -273,7 +273,7 @@ We will plan to **automatically identify visually distinctive content types**. T
 
 
 
-**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests.**
+**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. Do get in  touch if you are interested in this.**
 
 
 <br>
