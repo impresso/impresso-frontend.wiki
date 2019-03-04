@@ -17,6 +17,7 @@
 * date range filtering will be improved
 
 <br>
+
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
 
 <br>
