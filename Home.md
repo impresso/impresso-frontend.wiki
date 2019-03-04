@@ -35,18 +35,18 @@ Here a short overview of what to expect from this and future releases:
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="220" align="left"/>
 
-Start your query with the search box by typing a first **keyword** (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
+Start your query with the search box by typing a first **keyword** (for example _Paris_ or for the movie _Paris, Texas_) and press enter. To add another keyword (_France_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
 Change the scope of the query with the **filters** and validate the choice of the filters by clicking the “Search” button below. 
 
 You can limit **date ranges** in your search in two ways: 
-    * On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
-    * On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
+* On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
+* On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
 
 You can limit the scope of the query to **one newspaper title or to front pages** only. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box.
 
 To expand again the scope to all newspaper titles, delete the selection by clicking on the "x" in the box.
 
-To start a new search, click on **“Clear”** at the bottom of the search panel to erase all filters you have set so far.
+To start a new search, click on **_Clear_** at the bottom of the search panel to erase all filters you have set so far.
 
 
 <br>
@@ -56,7 +56,7 @@ To start a new search, click on **“Clear”** at the bottom of the search pane
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="220" align="left"/>
 
-For this first release we focused on adding a first set **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
+For this release we focused on adding a first set **Swiss newspapers** to the corpus. Check the _**Newspaper Titles**_ segment in the interface to get an overview of what has been included in this release.
 
 
 <br>
@@ -74,7 +74,7 @@ For this first release we focused on adding a first set **Swiss newspapers** to 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="220" align="left"/>
 
 
-Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in “Paris” as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names “Bismarck”, “Otto von Bismarck” and “Bismark” (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
 
 <br>
 
@@ -89,7 +89,7 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="220" align="left"/>
 
-Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example “Europe” is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the “Topics” section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example _Europe_ is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the _**Topics**__ section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 
 <br>
 
@@ -106,7 +106,7 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
 
-Collections let you store and organize articles. You are now able to **add articles to your own collections**. To add one article to one or more collection, use “add to collection” and here, define the name of the collection by typing it and clicking on “create new”. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use _**Add to collection**_ and here, define the name of the collection by typing it and clicking on _**Create new**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
@@ -123,7 +123,7 @@ To add several articles: on the side of the article list, notice the boxes that 
 # April 2019: Beta release  
 <br>
 
-**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the alpha release will be gone.**
+**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the Alpha Release will be gone.**
 
 <br>
 
@@ -140,7 +140,7 @@ We will add the **Luxembourgish newspaper collections** to the corpus. Additiona
 
 <br>
 
-**Named entities will be disambiguated**, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an **entity page** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
+**Named entities will be disambiguated**, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an **_Entity page_** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
 
 <br>
 <br>
@@ -274,7 +274,7 @@ We will plan to **automatically identify visually distinctive content types**. T
 
 
 
-**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. Do get in  touch if you are interested in this.**
+**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. [Do get in touch](mailto:info@impresso-project.ch) if you are interested in this.**
 
 
 <br>
