@@ -4,7 +4,7 @@
 
 **The alpha release of the impresso interface contains all the important features you expect from a newspaper interface: Search, search facets and a viewer which lets you read and explore newspaper articles. We are also rolling out some more advanced features: Named entities, topic models and collections.**
 
-**Beware however that this is our very first release and that things can still a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
+**Beware however that this is our very first release and that things can still be a bit rough around the edges. Interface features, topic models and named entities have not yet reached their final shape, _quality will improve significantly_ until the next release.**
 
 <br>
 <br>
@@ -12,8 +12,8 @@
 ### Known issues
 
 <br>
-
-* some article have no text, this is a data problem and under investigation
+A list of things which are already under investigation:
+* some article have no text, this is a data problem
 * highlighting does not always work
 * we display raw OCR output without any postprocessing whatsoever; future releases will show improvement
 * the interface is optimized for Firefox and Chrome, Safari may cause issues
@@ -23,7 +23,7 @@
 
 <br>
 
-_Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch>, use the button on the lower right or use our Slack channel to let us know._
+_**Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch>, use the button on the lower right or use the [_impresso_ community Slack channel](https://impresso-community.slack.com) to let us know.**_
 
 <br>
 
