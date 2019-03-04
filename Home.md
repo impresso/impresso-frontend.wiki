@@ -29,7 +29,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 <br>
 
-Here a short overview of what to expect from this and future releases:
+## Here a short overview of what to expect from this and the forthcoming beta and public releases:
 
 <br>
 
