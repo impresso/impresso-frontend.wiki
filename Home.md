@@ -83,7 +83,7 @@ Collections let you **store and organize articles**. You are now able to add art
 <br>
 <br>
 
-### Known bugs:
+### Known issues:
 <br>
 * highlighting does not always work, we are working on it
 
