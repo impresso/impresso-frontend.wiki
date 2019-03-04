@@ -24,9 +24,8 @@
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch>, use the button on the lower right or use our Slack channel to let us know._
 
 <br>
-<br>
 
-Below you will find a short overview of what to expect from this release:
+Here a short overview of what to expect from this and future releases:
 
 <br>
 
@@ -34,18 +33,18 @@ Below you will find a short overview of what to expect from this release:
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="220" align="left"/>
 
-Start your query with the search box by typing a first keyword (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
-Change the scope of the query with the filters and validate the choice of the filters by clicking the “Search” button below. 
+Start your query with the search box by typing a first **keyword** (_“Paris”_ or for the movie _“Paris, Texas”_) and press enter. To add another keyword (_“France”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
+Change the scope of the query with the **filters** and validate the choice of the filters by clicking the “Search” button below. 
 
-You can limit date ranges in your search in two ways: 
+You can limit **date ranges** in your search in two ways: 
 * On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
 * On the timeline, the greyed area is the selected area, so change there the selection, go to the extremities of the timeline and when the mouse turns into a double arrow, move the grey area to the needed limits.
 
-You can limit the scope of the query to one newspaper title or to front pages only. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box.
+You can limit the scope of the query to **one newspaper title or to front pages** only. Selection of multiple newspapers as filters will be added at a later stage. Click on the title to select it. When selected it will appear below the search box.
 
 To expand again the scope to all newspaper titles, delete the selection by clicking on the "x" in the box.
 
-To start a new search, click on “Clear” at the bottom of the search panel to erase all filters you have set so far.
+To start a new search, click on **“Clear”** at the bottom of the search panel to erase all filters you have set so far.
 
 
 <br>
