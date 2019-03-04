@@ -13,11 +13,13 @@
 
 <br>
 
-* highlighting does not always work, we are working on it
+* some article have no text, this is a data problem and under investigation
+* highlighting does not always work
 * we display raw OCR output without any postprocessing whatsoever; future releases will show improvement
 * the interface is optimized for Firefox and Chrome, Safari may cause issues
 * newspaper metadata is still incomplete
 * date range filtering will be improved
+* the English language articles are an artifact caused by poor OCR
 
 <br>
 
