@@ -39,7 +39,8 @@ For this first release we focused on adding our **Swiss newspapers** to the corp
 <br>
 <br>
 <br>
-
+<br>
+<br>
 
 ## Named entities mentions
 <img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="180" align="left"/>
