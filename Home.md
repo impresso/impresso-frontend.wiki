@@ -6,14 +6,7 @@ Beware however that this is our very first release and that things can still a b
 
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
 
-<style type="text/css">
-.image-left {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  float: right;
-}
-</style>
+
 
 Below you will find a short overview of what to expect from this release:
 
