@@ -11,7 +11,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 Below you will find a short overview of what to expect from this release:
 
 ## Search
-![Search Example](https://impresso.github.io/assets/screenshots/search.png)
+![Search Example](https://impresso.github.io/assets/screenshots/search.png){.float-left}
 
 
 Start your query with the search box by typing a first keyword (_“paris”_ or _“paris/texas”_) and press enter. To add another keyword (_“france”_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
