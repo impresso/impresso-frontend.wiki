@@ -25,7 +25,7 @@ A list of things which are already under investigation:
 
 <br>
 
-**_Have you noticed something wrong or irritating in the interface? Please email us at_ <info@impresso-project.ch>, _use the_ button on the lower right _or use the_ [impresso community Slack channel](https://impresso-community.slack.com) _to let us know._**
+Have you noticed something wrong or irritating in the interface? Please email us at _**<info@impresso-project.ch>**_, use the _**Feedback Button**_ on the lower right or use the _**[impresso community Slack channel](https://impresso-community.slack.com)_** to let us know.
 
 <br>
 
