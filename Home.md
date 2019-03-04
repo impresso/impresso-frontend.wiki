@@ -33,16 +33,6 @@ To start a new search, click on “Clear” at the bottom of the search panel to
 <img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/newspapers.png" width="180" align="left">
 For this first release we focused on adding our **Swiss newspapers** to the corpus. Check the _Newspaper Titles_ segment in the interface to get an overview of what has been included in this release.
 
-
-
-
-
-
-
-
-
-
-
 ## Named entities mentions
 
 <img src="https://github.com/impresso/impresso.github.io/blob/master/assets/screenshots/ner.png" width="180" align="left">
@@ -58,7 +48,7 @@ Put very simply, topic models allow us to automatically identify articles which 
 <img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="180" align="left">
 Collections let you **store and organize articles**. You are now able to add articles to your own collections and to **save your search queries**.
 
-### Known bugs or imperfections:
+## Known bugs or imperfections:
 
 * highlighting does not always work, we are working on it
 
