@@ -6,7 +6,7 @@
 
 _Have you noticed something wrong or irritating in the interface? Please email us at <info@impresso-project.ch> or use the button on the lower right to let us know._
 
-### Known issues:
+### Known issues
 <br>
 
 * highlighting does not always work, we are working on it
