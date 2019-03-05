@@ -8,6 +8,7 @@ Beware however that this is our very first release and that things can still be 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+[![IMAGE ALT TEXT HERE](https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1)](https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1) 
 
 _Here is what you can expect from this and the forthcoming beta and public releases:_
 
