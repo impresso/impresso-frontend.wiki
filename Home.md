@@ -10,7 +10,7 @@ Beware however that this is our very first release and that things can still be 
 
 _Here is what you can expect from this and the forthcoming beta and public releases:_
 
-<a href="https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1"><img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png" style="width:854px; height:480px" title="_impresso_ Alpha Release Walkthrough" alt="Alpha"></a>
+<a href="https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1"><img src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png" style="height:240px" title="_impresso_ Alpha Release Walkthrough" alt="Alpha"></a>
 
 <br>
 <br>
