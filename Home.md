@@ -45,8 +45,7 @@ And here a list of things which are already under investigation:
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/search.png" width="220" align="left"/>
 
-Start your query with the search box by typing a first **keyword** (for example _Paris_ or for the movie _Paris, Texas_) and press enter. To add another keyword (_France_), repeat and press enter. Your keywords will appear below the search bar. Click on them to choose whether you want to include them or exclude them from your query. You can also choose between “exact”, “regular” and “fuzzy” precision in your search.
-Change the scope of the query with the **filters** and validate the choice of the filters by clicking the “Search” button below. 
+Start your query with the search box by typing a first **keyword** (for example _Paris_ or for the movie _Paris, Texas_) and press enter. To add another keyword (_France_), repeat and press enter. Your keywords will appear below the search bar. Change the scope of the query with the **filters** and validate the choice of the filters by clicking the “Search” button below. 
 
 You can limit **date ranges** in your search in two ways: 
    + On the time boxes: you can navigate in the calendar or just type in the year you aim. Don’t forget to select a day to validate the chronological limits.
