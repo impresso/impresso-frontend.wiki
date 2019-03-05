@@ -22,11 +22,14 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 And here a list of things which are already under investigation:
 * some article appear to have no text associated to them
 * coordinates for blue highlights for articles in a page are sometimes off
-* yellow highlights for searched keywords in a page do not always work
+* yellow highlights for searched keywords in a page does not work yet
 * we display raw OCR output without any postprocessing whatsoever; future releases will show improvement
 * the interface is optimized for Firefox and Chrome, Safari may cause issues
 * newspaper metadata is still incomplete
 * date range filtering will be improved
+* keywords from previous searches can not be deleted in Firefox
+* keyword editing causes problems in Chrome
+* "exact", "regular", "fuzzy" search does not work yet
 * the English language articles are an artifact caused by poor OCR
 
 <br>
