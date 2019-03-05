@@ -6,9 +6,7 @@ The alpha release of the impresso interface contains **the basic features** you 
 
 Beware however that this is our very first release and that things can still be a bit rough around the edges. **Interface features, topic models and named entities have not yet reached their final shape, quality will improve significantly** until the next release.
 
-
-
-[![_impresso_ Alpha Release Walkthrough](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png)](https://www.youtube.com/embed/mILdVIhNc0Ycc_load_policy=1 "_impresso_ Alpha Release Walkthrough")
+[![_impresso_ Alpha Release Walkthrough](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png)](https://www.youtube.com/embed/mILdVIhNc0Y?cc_load_policy=1 "_impresso_ Alpha Release Walkthrough")
 
 
 _Here is what you can expect from this and the forthcoming beta and public releases:_
