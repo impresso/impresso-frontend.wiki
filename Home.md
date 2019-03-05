@@ -8,9 +8,8 @@ Beware however that this is our very first release and that things can still be 
 
 
 
-[![Everything Is AWESOME](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png)](https://www.youtube.com/embed/mILdVIhNc0Y "Everything Is AWESOME")
+[![_impresso_ Alpha Release Walkthrough](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/youtube-alpha-walkthrough.png)](https://www.youtube.com/embed/mILdVIhNc0Ycc_load_policy=1 "_impresso_ Alpha Release Walkthrough")
 
-https://www.youtube.com/embed/mILdVIhNc0Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 _Here is what you can expect from this and the forthcoming beta and public releases:_
 
