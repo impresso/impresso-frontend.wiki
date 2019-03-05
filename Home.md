@@ -95,7 +95,7 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="220" align="left"/>
 
-Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example _Europe_ is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the _**Topics**__ section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
+Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example _Europe_ is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the _**Topics**_ section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 
 <br>
 
