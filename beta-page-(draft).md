@@ -18,8 +18,14 @@ Amongst countless other small tweaks and improvements, we redesigned the search 
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/search_facets.png" width="220" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/search_facets.png" width="320" align="left"/>
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -39,11 +45,11 @@ Amongst countless other small tweaks and improvements, we redesigned the search 
 
 ### New Timeline for newspapers
 
-The perfect corpus does not exist and impresso is committed to helping you deal with inherent imperfections. To give you a better sense of what is or is not available in the impresso corpus, we added a **newly designed timeline** in the Newspapers section. But also please note that many of the now missing issues will be added within the next few weeks. 
+The perfect corpus does not exist and _impresso_ is committed to helping you deal with inherent imperfections. To give you a better sense of what is or is not available in the _impresso_ corpus, we added a **newly designed timeline** in the Newspapers section. But also please note that many of the now missing issues will be added within the next few weeks. 
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/missing_issues.png"  align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/missing_issues.png" width="620" align="left"/>
 
 <br>
 <br>
@@ -52,13 +58,11 @@ The perfect corpus does not exist and impresso is committed to helping you deal 
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
+
 
 ### Export data
 
-The ability to **export data** is one of the among the most requested features. You can now download a large number of metadata from items in your searches for further processing with other analytic tools. The downloaded .csv file includes for example the date, language, newspaper, issue and of course the article content.
+The ability to export data is one of the among the most requested features. You can now **download a large number of metadata** from items in your searches for further processing with other analytic tools. The downloaded .csv file includes for example the date, language, newspaper, issue and of course the article content.
 
 <br>
 
@@ -84,7 +88,7 @@ The ability to **export data** is one of the among the most requested features. 
 <br>
 
 
-### Known issues
+# Known issues
 
 <br>
 
@@ -124,11 +128,23 @@ You can limit the scope of the query to **one newspaper title or to front pages*
 <br>
 <br>
 
+<br>
+<br>
+<br>
+
+<br>
+<br>
+
+<br>
+
+<br>
+<br>
+
 ### Corpus
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="220" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="320" align="left"/>
 
 For this release we focused on adding a first set **Swiss newspapers** to the corpus. Check the _**Newspaper Titles**_ segment in the interface to get an overview of what has been included in this release.
 
@@ -142,10 +158,19 @@ For this release we focused on adding a first set **Swiss newspapers** to the co
 <br>
 <br>
 <br><br><br>
+<br>
+
+<br>
+<br>
+<br>
+
+<br>
+<br>
+
 
 ### Named entities mentions
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="220" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="320" align="left"/>
 
 
 Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
@@ -161,7 +186,7 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 
 ### Topic models
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="220" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="320" align="left"/>
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example _Europe_ is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the _**Topics**_ section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 
@@ -178,9 +203,9 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 
 ### Collections
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="220" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="320" align="left"/>
 
-Collections let you store and organize articles. You are now able to add articles to your own collections. To add one article to one or more collection, use _**Add to Collection**_ and here, define the name of the collection by typing it and clicking on _**Create New**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organize articles. You are able to add articles to your own collections. To add one article to one or more collection, use _**Add to Collection**_ and here, define the name of the collection by typing it and clicking on _**Create New**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
@@ -194,168 +219,63 @@ To add several articles: on the side of the article list, notice the boxes that 
 <br>
 <br>
 
-# April 2019: Beta release  
+
+# Outlook: Future releases
+
+## June 2019: Public release
 <br>
 
-**This release will see important additions to the corpus and to the advanced features. Also, it will be a smoother user experience since many of the rough edges from the Alpha Release will be gone.**
+For the first public release we add many more advanced features: a page for every person, institution and location mentioned in the corpus.
 
-<br>
-
-### Corpus
-
-<br>
-
-We will add the **Luxembourgish newspaper collections** to the corpus. Additional metadata will be added to allow better filtering.
-
-<br>
-<br>
-
-### Named entities
 
 <br>
 
-**Named entities will be disambiguated**, this means that you will now be able to distinguish between Paris (France) vs. Paris (Texas). We will also add an **_Entity page_** which will give you an overview of how frequently it appeared in the corpus and which other entities it was associated with.
-
-<br>
-<br>
-
-### OCR quality assessment
-<br>
-
-We will add an **estimate of the quality of the OCR** per article which allows to identify search problems related to poor OCR.
-
-<br>
-<br>
-
-### Collections and queries
+We will also add and the possibility to search for images which are similar to each other. 
 
 <br>
 
-You will be able to **save your queries**.
-
-
-<br><br><br><br>
-
-
-# June 2019: Public release
-<br>
-
-**For the first public release we add many more advanced features: a visual search tool, text reuse detection, search keyword suggestion and visual collection comparison. In addition, we will add more newspapers from Switzerland to the corpus.**
+You will receive **suggestions for your search queries** to improve your results. 
 
 <br>
+
+We will have a **help page** with additional information about the interface in place as well as more **recipes: examples for advanced searches** that you can easily adapt for your own purposes. 
+
 <br>
 
-### Corpus
-<br>
-
-We will add more newspapers/periodocals from Switzerland among them **Schweizerisches Wirtschaftsarchiv and Bundesblatt**.
-
+We will also have the complete Luxembourgish and additional newspapers from Switzerland in the corpus.**
 
 <br>
 <br>
 
 
-### Search
-
-<br>
-
-You will now receive **suggestions for your search queries** to improve your results. We will have a **help page** with additional information about the interface in place as well as more **recipes: examples for advanced searches** that you can easily adapt for your own purposes.
-
-<br>
-<br>
-
-### Text reuse
-
-<br>
+## Autumn 2019: The 4th release
 
 You will be able to **search for recurrent text segments throughout the corpus**. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
-
-<br>
-<br>
-
-### Post-OCR Corrections
 
 <br>
 
 Depending on the newspaper font style (Gothic/Antiqua), different techniques can lead to **sometimes dramatic improvements in the quality of character recognition**. This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
 
 <br>
-<br>
-
-### Evaluation and confidence scores for named entity recognition
-
-<br>
 
 The models used to extract entities will be evaluated against a ground truth which will cover several newspapers and 20 time periods. This will help us **assess the quality of entity recognition**. We will attempt to add confidence scores for each extracted entity mention in the interface.
-
-<br>
-<br>
-
-
-### Collections
 
 <br>
 
 We will add a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
 
 <br>
-<br>
-
-### Recommendations
-
-<br>
 
 A first recommendation service will be available which will **suggest articles with similar content**.
 
-<br><br><br><br>
-
-# October 2019
-
 <br>
 
-**This release will add tools which allow you to track semantic shifts of words over time by taking into account how their word-neighbors change. Other than that this release will have additional recommendation features and focus on improvements based on the feedback from our testers.**
-
-<br>
-<br>
-
-### Search
-
-<br>
-
-We will add a **visual search function** based on an index of all images in the corpus. This will let you e.g. trace occurrences of a given photo within the corpus.
-
-<br>
-<br>
-
-### Collections and queries
-
-<br>
-
-You will be able to **tag articles in your collections** and use those tags to retrieve subsets of your articles across collections.
-
-<br>
-<br>
-
-
-### Article type distinction
-
-<br>
-
-We will plan to **automatically identify visually distinctive content types**. This will allow you to search - for example - only for mastheads, weather reports, crosswords or stock exchange listings. 
-
-<br>
-<br>
-
-
-
-**After the October release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. [Do get in touch](mailto:info@impresso-project.ch) if you are interested in this.**
-
+Finally, this release will add tools which allow you to track semantic shifts of words over time by taking into account how their word-neighbors change. 
 
 <br>
 <br>
 <br>
 
 
-<br>
+**After the autumn release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. [Do get in touch](mailto:info@impresso-project.ch) if you are interested in this.**
 
-<br>
