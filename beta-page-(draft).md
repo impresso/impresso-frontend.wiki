@@ -14,7 +14,7 @@ For this beta release of the impresso interface we introduce the **first version
 ### Redesigned search page
 
 
-Amongst countless other small tweaks and improvements, we redesigned the search page including the facet filters and date ranges. Take a look and tell us what you think!
+Amongst countless other small tweaks and improvements, we added the possibility to add your collections as facets and redesigned the search page including the facet filters and date ranges. Take a look and tell us what you think!
 
 <br>
 
