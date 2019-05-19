@@ -144,7 +144,7 @@ You can limit the scope of the query to **one newspaper title or to front pages*
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/newspapers.png" width="320" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/newspapers_list.png" width="320" align="left"/>
 
 For this release we focused on adding a first set **Swiss newspapers** to the corpus. Check the _**Newspaper Titles**_ segment in the interface to get an overview of what has been included in this release.
 
@@ -186,7 +186,7 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 
 ### Topic models
 <br>
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/topicmodels.png" width="320" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/topics_list.png" width="320" align="left"/>
 
 Put very simply, topic models allow us to automatically identify articles which have words in common and may therefore be related to each other. Topic models can help you to get an overview of the different contexts in which for example _Europe_ is mentioned in the corpus. You can also **use topic models as filters to narrow down search results**. In the _**Topics**_ section you can filter all topics for keywords of interest and use the graph to explore visually how they overlap. Click on a topic to explore the underlying articles. 
 
