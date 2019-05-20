@@ -10,6 +10,8 @@ For this beta release of the impresso interface we introduce the **first version
 <br>
 <br>
 <br>
+<br>
+<br>
 
 ### Redesigned search page
 
@@ -182,6 +184,8 @@ _To learn more about named entities, take a look at our blog post **[ Named enti
 <br><br><br>
 <br>
 <br>
+<br>
+<br>
 
 ### Topic models
 <br>
@@ -196,7 +200,10 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <br>
 
-
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -221,7 +228,7 @@ To add several articles: on the side of the article list, notice the boxes that 
 
 # Outlook: Future releases
 
-## June 2019: Public release
+### June 2019: Public release
 <br>
 
 The first public release will include the following features: 
@@ -251,7 +258,7 @@ We will also have the **complete Luxembourgish and additional newspapers from Sw
 <br>
 
 
-## Autumn 2019: The 4th release
+### Autumn 2019: The 4th release
 
 You will be able to **search for recurrent text segments throughout the corpus**. This will allow you to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
 
