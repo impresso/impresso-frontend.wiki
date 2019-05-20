@@ -2,33 +2,27 @@
 
 <br>
 
+For this beta release of the impresso interface we introduce the **first version of visual search**. You can now **filter all available images, by date and newspaper,** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
+
+<br>
+
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/beta_main.png" width="820" align="left"/>
 
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-For this beta release of the impresso interface we introduce the **first version of visual search**. You can now **filter all available images, by date and newspaper,** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
-
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 
 ### Redesigned search page
@@ -43,12 +37,6 @@ Amongst countless other small tweaks and improvements, we added the possibility 
 
 
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 <br>
 <br>
 <br>
@@ -79,12 +67,7 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 
 ### Export data
@@ -110,13 +93,7 @@ The ability to export data is among the most requested features. You can now **b
 
 <br>
 <br>
-<br>
-<br>
 
-<br>
-<br>
-<br>
-<br>
 
 
 # Known issues
