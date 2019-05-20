@@ -4,7 +4,7 @@ For this beta release of the impresso interface we introduce the **first version
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/beta_main.png" align="left"/>
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/beta_main.png" width="620" align="left"/>
 
 <br>
 <br>
