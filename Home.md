@@ -6,7 +6,7 @@ For this beta release of the impresso interface we introduce the **first version
 
 <br>
 
-As always, we value your feedback! You can email us at **<info@impresso-project.ch>**, use the **Feedback Button** on the lower right or use the **[impresso community Slack channel](https://impresso-community.slack.com)** to share your thoughts and observations._
+_As always, we value your feedback! You can email us at **<info@impresso-project.ch>**, use the **Feedback Button** on the lower right or use the **[impresso community Slack channel](https://impresso-community.slack.com)** to share your thoughts and observations._
 
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/beta_main.png" width="820" align="left"/>
