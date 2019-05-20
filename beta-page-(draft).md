@@ -242,7 +242,7 @@ We will have a **help page** with additional information about the interface in 
 
 <br>
 
-We will also have the complete Luxembourgish and additional newspapers from Switzerland in the corpus.**
+We will also have the **complete Luxembourgish and additional newspapers from Switzerland** in the corpus.
 
 <br>
 <br>
