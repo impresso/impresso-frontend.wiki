@@ -1,6 +1,6 @@
 # Beta release: May 2019
 
-For this beta release of the impresso interface we introduce the **first version of image exploration**. You can now **filter all available images** by date and newspaper and whether or not it appeared on a frontpage. Another way to explore images was added to the article viewer: Just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
+For this beta release of the impresso interface we introduce the **first version of image exploration**. You can now **display all available images** and **display them by date and newspaper** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
 
 <br>
 
@@ -100,10 +100,10 @@ And here a list of things which are already under investigation:
 * some article appear to have no text associated to them
 * coordinates for blue highlights for articles in a page are sometimes off
 * yellow highlights for searched keywords in a page does not work yet
-* we display raw OCR output without any postprocessing whatsoever; future releases will show improvement
-* the interface is optimized for Firefox and Chrome, Safari may cause issues
+* we display raw OCR output without any post-processing whatsoever; future releases will show improvement
+* the interface is optimised for Firefox and Chrome, Safari may cause issues
 * newspaper metadata is still incomplete
-* the English language articles are an artifact caused by poor OCR
+* the English language articles are an artefact caused by poor OCR
 
 <br>
 <br>
@@ -122,7 +122,7 @@ Start your query with the search box by typing a first **keyword** (for example 
 
 You can limit **date ranges** in your search in two ways by typing in the year boxes or by dragging the orange area in the chart.
 
-You can limit the scope of the query to **one newspaper title or to front pages** only. Click on the title to select it. When selected it will appear in the search box.
+You can limit the scope of the query to **one newspaper title or to front pages** only. Click on the title to select it. When selected it will appear in the search box. You can add several newspaper titles in this way.
 
 
 <br>
@@ -173,7 +173,7 @@ For this release we focused on adding a first set **Swiss newspapers** to the co
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="320" align="left"/>
 
 
-Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorized as a person - quality will improve over time. Also note that for now entities are recognized and categorized (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorised as a person - quality will improve over time. Also note that for now entities are recognised and categorised (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
 
 <br>
 
@@ -205,7 +205,7 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/collections.png" width="320" align="left"/>
 
-Collections let you store and organize articles. You are able to add articles to your own collections. To add one article to one or more collection, use _**Add to Collection**_ and here, define the name of the collection by typing it and clicking on _**Create New**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
+Collections let you store and organise articles. You are able to add articles to your own collections. To add one article to one or more collection, use _**Add to Collection**_ and here, define the name of the collection by typing it and clicking on _**Create New**_. If you have already created one or several collections, you can add the article to the collection by clicking on them. When an article has been added to a collection, the labels of these collections will appear on the article listing.
 To add several articles: on the side of the article list, notice the boxes that can help you select several articles at once and add them to one or several collections.
 
 
@@ -270,12 +270,12 @@ A first recommendation service will be available which will **suggest articles w
 
 <br>
 
-Finally, this release will add tools which allow you to track semantic shifts of words over time by taking into account how their word-neighbors change. 
+Finally, this release will add tools which allow you to track semantic shifts of words over time by taking into account how their word-neighbours change. 
 
 <br>
 <br>
 <br>
 
 
-**After the autumn release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customized data visualisations which match their specific research interests. [Do get in touch](mailto:info@impresso-project.ch) if you are interested in this.**
+**After the autumn release we will begin working on custom visualisation case studies. Here we seek to support scholars with their projects by providing customised data visualisations which match their specific research interests. [Do get in touch](mailto:info@impresso-project.ch) if you are interested in this.**
 
