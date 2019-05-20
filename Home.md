@@ -58,10 +58,10 @@ Amongst countless other small tweaks and improvements, we added the possibility 
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/missing_issues.png" width="620" align="left"/>
-
 The perfect corpus does not exist and _impresso_ is committed to helping you deal with inherent imperfections. To give you a better sense of what is or is not available in the _impresso_ corpus, we added a **newly designed timeline** in the Newspapers section. But also please note that many of the now missing issues will be added within the next few weeks. 
 
+
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/missing_issues.png" width="620" align="left"/>
 
 
 <br>
@@ -73,10 +73,11 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 ### Export data
 
 <br>
+The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/export.png" width="520" align="left"/>
 
-The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
+
 
 
 
