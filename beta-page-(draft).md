@@ -1,6 +1,6 @@
 # Beta release: May 2019
 
-For this beta release of the impresso interface we introduce the **first version of image exploration**. You can now **display all available images** and **display them by date and newspaper** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
+For this beta release of the impresso interface we introduce the **first version of visual search**. You can now **filter all available images, by date and newspaper,** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
 
 <br>
 
@@ -62,7 +62,7 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 
 ### Export data
 
-The ability to export data is one of the among the most requested features. You can now **download a large number of metadata** from items in your searches for further processing with other analytic tools. The downloaded .csv file includes for example the date, language, newspaper, issue and of course the article content.
+The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
 
 <br>
 
@@ -96,14 +96,13 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 <br>
 
-And here a list of things which are already under investigation:
-* some article appear to have no text associated to them
-* coordinates for blue highlights for articles in a page are sometimes off
-* yellow highlights for searched keywords in a page does not work yet
-* we display raw OCR output without any post-processing whatsoever; future releases will show improvement
+Here a list of things which are already under investigation:
+* some articles appear to have no text associated to them
+* blue highlights of article positions on facsimiles are sometimes off
+* we display raw OCR output without any post-processing whatsoever; future releases will include, when possible, OCR post-correction
 * the interface is optimised for Firefox and Chrome, Safari may cause issues
 * newspaper metadata is still incomplete
-* the English language articles are an artefact caused by poor OCR
+* articles marked as English are an artefact caused by poor OCR
 
 <br>
 <br>
@@ -168,12 +167,12 @@ For this release we focused on adding a first set **Swiss newspapers** to the co
 <br>
 
 
-### Named entities mentions
+### Named entity mentions
 <br>
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/ner.png" width="320" align="left"/>
 
 
-Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorised as a person - quality will improve over time. Also note that for now entities are recognised and categorised (pers/org), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
+Named entities are **automatically detected** names of **persons and locations**. Future releases will also include organisations. In the search bar you can already select whether you are interested e.g. in _Paris_ as a person or a location. You may notice wrongly assigned entities - e.g. a location miscategorised as a person - quality will improve over time. Also note that for now entities are recognised and categorised (pers/loc), but not yet disambiguated, i.e. attached to a unique referent. Consequently, the detected names _Bismarck_, _Otto von Bismarck_ and _Bismark_ (with an OCR mistake or typo) correspond to three different mentions, not yet linked all together. 
 
 <br>
 
@@ -225,12 +224,16 @@ To add several articles: on the side of the article list, notice the boxes that 
 ## June 2019: Public release
 <br>
 
-For the first public release we add many more advanced features: a page for every person, institution and location mentioned in the corpus.
+The first public release will include the following features: 
 
 
-<br>
+<br> 
 
 We will also add and the possibility to search for images which are similar to each other. 
+
+<br> 
+
+Named entity disambiguation with a page for every person, institution and location mentioned in the corpus.
 
 <br>
 
