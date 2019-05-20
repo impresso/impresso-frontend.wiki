@@ -261,10 +261,10 @@ The first public release will include the following features and additions:
 
 <br>
 
-* the possibility to **search for images which are similar to each other**. 
-* Named entity disambiguation with **a page for every person, institution and location** mentioned in the corpus.
+* the possibility to **search for images which are similar to each other**
+* Named entity disambiguation with **a page for every person, institution and location** mentioned in the corpus
 * **keyword suggestions** to improve your search queries
-* a **help page** with additional information about the interface in place as well as **recipes**: examples for advanced searches that you can easily adapt for your own purposes. 
+* a **help page** with additional information about the interface in place as well as **recipes**: examples for advanced searches that you can easily adapt for your own purposes
 * the **complete Luxembourgish and additional newspapers from Switzerland** in the corpus.
 
 <br>
@@ -276,11 +276,11 @@ The first public release will include the following features and additions:
 <br>
 The autumn release will include the following features and additions: 
 
-* **search for recurrent text segments throughout the corpus** to trace how e.g. a press release has been altered and how it spread over time and across newspapers.
-* **sometimes dramatic improvements in the quality of character recognition** depending on the newspaper font style (Gothic/Antiqua). This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text.
-* **information on the quality of entity recognition** - the models used to extract entities will be evaluated against a ground truth which will cover several newspapers and 20 time periods. We will attempt to add confidence scores for each extracted entity mention in the interface.
-* a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ.
-* a **recommendation service** will be available which will suggest articles with similar content.
+* **search for recurrent text segments throughout the corpus** to trace how e.g. a press release has been altered and how it spread over time and across newspapers
+* **sometimes dramatic improvements in the quality of character recognition** depending on the newspaper font style (Gothic/Antiqua). This in turn will  improve the quality of our text processing and yield for example better keyword searches, named entity recognition and finally more legible text
+* **information on the quality of entity recognition** - the models used to extract entities will be evaluated against a ground truth which will cover several newspapers and 20 time periods. We will attempt to add confidence scores for each extracted entity mention in the interface
+* a tool for the **visual comparison of collections** which will help you to detect where two collections overlap and differ
+* a **recommendation service** will be available which will suggest articles with similar content
 * tools which allow you to **track semantic shifts of words over time** by taking into account how their word-neighbours change. 
 
 <br>
