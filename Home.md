@@ -18,6 +18,9 @@ For this beta release of the impresso interface we introduce the **first version
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
 
 ### Redesigned search page
 
@@ -215,6 +218,8 @@ _To learn more about topic modeling, take a look at our blog post **[ About Topi
 <br>
 <br>
 
+<br>
+<br>
 <br>
 <br>
 <br>
