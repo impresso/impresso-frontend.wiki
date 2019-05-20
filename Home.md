@@ -22,6 +22,12 @@ For this beta release of the impresso interface we introduce the **first version
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -37,6 +43,8 @@ Amongst countless other small tweaks and improvements, we added the possibility 
 
 
 
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -70,6 +78,8 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 <br>
 <br>
 <br>
+<br>
+<br>
 
 
 
@@ -78,10 +88,15 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 <br>
 The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
 
+<br>
+<br>
+
+
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/export.png" width="520" align="left"/>
 
 
-
+<br>
+<br>
 
 
 <br>
@@ -255,7 +270,7 @@ To add several articles: on the side of the article list, notice the boxes that 
 <br>
 
 
-### June 2019: Public release
+### July 2019: Public release
 <br>
 
 The first public release will include the following features and additions: 
