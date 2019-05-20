@@ -89,6 +89,7 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 ### Export data
 
 <br>
+
 The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
 
 <br>
