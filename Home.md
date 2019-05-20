@@ -1,12 +1,14 @@
 # Beta release: May 2019
 
-For this beta release of the impresso interface we introduce the **first version of visual search**. You can now **filter all available images, by date and newspaper,** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
-
 <br>
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/beta_main.png" width="820" align="left"/>
 
 <br>
+
+For this beta release of the impresso interface we introduce the **first version of visual search**. You can now **filter all available images, by date and newspaper,** and whether or not they appeared on a front page. Another way to explore images was added to the article viewer: just like the table of contents displays the list of article titles, the new tab “images” lets you **scroll through all images in a newspaper issue**.
+
+
 <br>
 <br>
 <br>
@@ -31,12 +33,15 @@ For this beta release of the impresso interface we introduce the **first version
 
 ### Redesigned search page
 
+<br>
+
+<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/search_facets.png" width="320" align="left"/>
 
 Amongst countless other small tweaks and improvements, we added the possibility to add your collections as facets and redesigned the search page including the facet filters and date ranges. Take a look and tell us what you think!
 
 <br>
 
-<img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/search_facets.png" width="320" align="left"/>
+
 
 <br>
 <br>
@@ -63,11 +68,13 @@ Amongst countless other small tweaks and improvements, we added the possibility 
 
 ### New Timeline for newspapers
 
-The perfect corpus does not exist and _impresso_ is committed to helping you deal with inherent imperfections. To give you a better sense of what is or is not available in the _impresso_ corpus, we added a **newly designed timeline** in the Newspapers section. But also please note that many of the now missing issues will be added within the next few weeks. 
-
 <br>
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/missing_issues.png" width="620" align="left"/>
+
+The perfect corpus does not exist and _impresso_ is committed to helping you deal with inherent imperfections. To give you a better sense of what is or is not available in the _impresso_ corpus, we added a **newly designed timeline** in the Newspapers section. But also please note that many of the now missing issues will be added within the next few weeks. 
+
+
 
 <br>
 <br>
@@ -82,11 +89,13 @@ The perfect corpus does not exist and _impresso_ is committed to helping you dea
 
 ### Export data
 
-The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
-
 <br>
 
 <img style="padding: 0 15px; float: left;" src="https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/screenshots/beta/export.png" width="520" align="left"/>
+
+The ability to export data is among the most requested features. You can now **bulk download metadata** of your search result items for further processing with other analytic tools. The downloaded .csv file includes the newspaper title, issue date, language as well as the article content.
+
+
 
 <br>
 <br>
