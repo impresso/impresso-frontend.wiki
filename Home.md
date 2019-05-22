@@ -133,6 +133,7 @@ _Have you noticed something wrong or irritating in the interface? Please email u
 
 Here a list of things which are already under investigation:
 * some articles appear to have no text associated to them
+* there is a problem to retrieve images stored in collections
 * blue highlights of article positions on facsimiles are sometimes off
 * we display raw OCR output without any post-processing whatsoever; future releases will include, when possible, OCR post-correction
 * the interface is optimised for Firefox and Chrome, Safari may cause issues
