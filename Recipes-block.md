@@ -18,14 +18,11 @@ Metadata such as the name of a newspaper or the language it was printed in can b
 
 
 ## How to use the image search
+There are different ways to search for images in the impresso corpus. 
 
-intro text
-* step
-* step
+How to search for similar images in the corpus:
+![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/image-similar-corpus.gif)
 
-{:.images}
-* tetet
-* rerre
 
 
 
