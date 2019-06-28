@@ -1,56 +1,46 @@
 ## How to export data
-You can export the article texts and their metadata as .csv files. You can export search results directly or save them to a collection.
 
-* step
-* step
+You can export the article texts and their metadata as .csv files for further analysis or just to keep a copy for yourself. In the exported .csv file you will have the most important metadata for each article as well as the full text.
 
-{:.images}
-* tetet
-* rerre
+![How to export your date](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/export.gif)
+
+
 
 ## How to use newspaper metadata as filters
+
 Metadata such as the name of a newspaper or the language it was printed in can be useful to filter your list of search results. Make your selection in the list of facets and confirm with "Apply".
 
 ![How to use filters](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/filters.gif)
-{:.images}
-* tetet
-* rerre
 
 
 ## How to use the image search
-impresso used machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
 
-You can pick an image you are interested in and see if identical or similar images appear:
+impresso uses machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
+
+You can pick an image you are interested in and see if there are identical or similar images:
+
 ![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/image-similar-corpus.gif)
+
 
 You can also upload your own image and check if there are similar images in our corpus:
 
+
+
+
+
 ## How to use topic models as filters?
-We are currently experimenting with topics as content filters. Try it out yourself: You can reduce the number of search results by selecting one or more topics which appear relevant for your research interest.
+
+We are experimenting with topics derived from topic modeling as content filters. You can reduce the number of search results by selecting one or more topics which appear relevant to your research interest.
+
 ![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/tm-filters.gif)
-
-intro text
-* step
-* step
-
-{:.images}
-* tetet
-* rerre
-
 
 
 
 ## How to update, manage, delete a collection
 
-intro text
-* step
-* step
+You have the opportunity to create you own collections of articles. You can decide whether you would like a small number of handselected articles or rather a large, search-based collection of up to 10.000 articles. Note that a future release will add the possibility to compare and contrast collections.
 
-{:.images}
-* tetet
-* rerre
-
-
+![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/create%20a%20collection.gif)
 
 
 ## How to export a collection
