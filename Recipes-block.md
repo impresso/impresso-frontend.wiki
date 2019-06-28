@@ -18,13 +18,12 @@ Metadata such as the name of a newspaper or the language it was printed in can b
 
 
 ## How to use the image search
-There are different ways to search for images in the impresso corpus. 
+impresso used machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
 
-How to search for similar images in the corpus:
+You can pick an image you are interested in and see if identical or similar images appear:
 ![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/image-similar-corpus.gif)
 
-
-
+You can also upload your own image and check if there are similar images in our corpus:
 
 ## How to use the TM as filters?
 
