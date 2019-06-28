@@ -11,7 +11,7 @@ You can export the article texts and their metadata as .csv files. You can expor
 ## How to use newspaper metadata as filters
 Metadata such as the name of a newspaper or the language it was printed in can be useful to filter your list of search results. Make your selection in the list of facets and confirm with "Apply".
 
-![How to use filters](assets/recipes_gifs/filters.gif)
+![How to use filters](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/filters.gif)
 {:.images}
 * tetet
 * rerre
