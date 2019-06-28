@@ -1,4 +1,24 @@
-## recipe
+## How to export data
+You can export the article texts and their metadata as .csv files. You can export search results directly or save them to a collection.
+
+* step
+* step
+
+{:.images}
+* tetet
+* rerre
+
+## How to use newspaper metadata as filters
+Metadata such as the name of a newspaper or the language it was printed in can be useful to filter your list of search results. Make your selection in the list of facets and confirm with "Apply".
+
+![How to use filters](assets/recipes_gifs/filters.gif)
+{:.images}
+* tetet
+* rerre
+
+
+## How to use the image search
+
 intro text
 * step
 * step
@@ -7,7 +27,62 @@ intro text
 * tetet
 * rerre
 
-## recipe
+
+
+## How to use the TM as filters?
+
+intro text
+* step
+* step
+
+{:.images}
+* tetet
+* rerre
+
+
+
+
+## How to update, manage, delete a collection
+
+intro text
+* step
+* step
+
+{:.images}
+* tetet
+* rerre
+
+
+
+
+## How to export a collection
+
+intro text
+* step
+* step
+
+{:.images}
+* tetet
+* rerre
+
+
+
+
+## How to use newspaper metadata as filters
+
+intro text
+* step
+* step
+
+{:.images}
+* tetet
+* rerre
+
+
+
+
+## How to use newspaper metadata as filters
+
 intro text
 * step
 * step
