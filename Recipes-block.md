@@ -25,7 +25,9 @@ You can pick an image you are interested in and see if identical or similar imag
 
 You can also upload your own image and check if there are similar images in our corpus:
 
-## How to use the TM as filters?
+## How to use topic models as filters?
+We are currently experimenting with topics as content filters. Try it out yourself: You can reduce the number of search results by selecting one or more topics which appear relevant for your research interest.
+![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/tm-filters.gif)
 
 intro text
 * step
