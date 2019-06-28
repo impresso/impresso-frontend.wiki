@@ -1,4 +1,4 @@
-## How to export data
+## How to export articles and their metadata
 
 You can export the article texts and their metadata as .csv files for further analysis or just to keep a copy for yourself. In the exported .csv file you will have the most important metadata for each article as well as the full text.
 
