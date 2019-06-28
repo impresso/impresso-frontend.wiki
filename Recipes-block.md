@@ -13,6 +13,15 @@ Metadata such as the name of a newspaper or the language it was printed in can b
 ![How to use filters](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/filters.gif)
 
 
+## How to use topic models as filters?
+
+We are experimenting with topics derived from topic modeling as content filters. You can reduce the number of search results by selecting one or more topics which appear relevant to your research interest. Alternatively, you can also exclude topics which are not of interest to you, e.g. the topic "_animal · chasse · oiseau · chiens · chien_" during a search for the history of the computer mouse. To do this, select "**NOT** containing" in the filter menu. 
+To learn more about topic modeling, how it works and how we use it in the impresso project, [we recommend this blog post](https://impresso-project.ch/news/2018/09/07/tradingzone-tm.html).
+
+![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/tm-filters.gif)
+
+
+
 ## How to use the image search
 
 impresso uses machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
@@ -27,12 +36,6 @@ You can also upload your own image and check if there are similar images in our 
 
 
 
-
-## How to use topic models as filters?
-
-We are experimenting with topics derived from topic modeling as content filters. You can reduce the number of search results by selecting one or more topics which appear relevant to your research interest.
-
-![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/tm-filters.gif)
 
 
 
