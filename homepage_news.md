@@ -1,7 +1,7 @@
 # News
 
 
-## [ Call for papers - Digitised newspapers - a new Eldorado for historians?](https://impresso-project.ch/news/2019/06/12/WS5-CfP.html)
+## [Call for papers - Digitised newspapers - a new Eldorado for historians?](https://impresso-project.ch/news/2019/06/12/WS5-CfP.html)
 ![eldorado](https://impresso-project.ch/assets/images/posts/WS5-CfP-Publicite-Volonte.png)
 > _Wed, 12.06 2019_ The large-scale digitisation of newspapers over the past decade has facilitated access to newspaper collections but also raised a series of issues for both libraries and users, and more specifically researchers: What does it mean to work in new ways with the traditional historical sources that are newspapers? How does the formal transformation of this source from analogue, microfilm and paper collections to digital ones affect research practices and questions? [Read more...](https://impresso-project.ch/news/2019/06/12/WS5-CfP.html)
 
