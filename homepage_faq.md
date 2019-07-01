@@ -6,7 +6,7 @@ newspapers as historical source + lit. references for CH and LU newspapers
 
 ### Which newspapers do you have in your corpus?
 
-In a nutshell, the impresso corpus contains the historical newspaper collections of the Swiss National Library, the National Library of Luxembourg, the Neue Zürcher Zeitung, Le Temps, the Valais State Archives and the Swiss Economic Archives. We recommend that you take a closer look at our overview of newspapers https://impresso-project.ch/app/#/newspapers/ 
+In a nutshell, the impresso corpus contains the historical newspaper collections of the Swiss National Library, the National Library of Luxembourg, the Neue Zürcher Zeitung, Le Temps, the Valais State Archives and the Swiss Economic Archives. We recommend that you take a closer look at [our overview of newspapers](https://impresso-project.ch/app/#/newspapers/). 
 
 
 ### Why can’t I see everything? How do I get access to the full corpus?
@@ -16,7 +16,7 @@ For legal reasons we can only show a subset of the newspapers. To gain access to
 
 ### Can I download everything? Do you have an API?
 
-impresso users can download text and metadata for a maximum of 10.000 articles in form of a .csv file to allow - for example - further processing topic modeling on personally curated corpora. For advanced users we provide access via an API. If this is of interest to you, please contact us at info@impresso-project.ch.
+impresso users can download text and metadata for a maximum of 10.000 articles in form of a .csv file to allow - for example - further processing topic modeling on personally curated corpora. For advanced users we provide access via an API. If this is of interest to you, please contact us at [info@impresso-project.ch](mailto:info@impresso-project.ch).
 
 <br>
 
@@ -58,4 +58,6 @@ We always look forward to hearing from you and to learn how you made use of impr
 
 ### Who is behind impresso?
 
-The impresso project is a Swiss-Luxembourgish research project dedicated to the computational enrichment of historical newspapers and the development of new workflows for (digital) historians. The core team consists of computational linguists, designers/developers as well as historians based at the DHLAB of the École polytechnique fédérale de Lausanne (EPFL), the University of Zurich and the Luxembourg Centre for Contemporary and Digital History (C2DH). The project is funded by the Swiss National Science foundation (grant CR- SII5_173719). Take a look at our project homepage for more details.
+The impresso project is a Swiss-Luxembourgish research project dedicated to the computational enrichment of historical newspapers and the development of new workflows for (digital) historians. The core team consists of computational linguists, designers/developers as well as historians based at the [DHLAB of the École polytechnique fédérale de Lausanne (EPFL)](http://dhlab.epfl.ch), the [Institute of Computational Linguistics at the University of Zurich](https://www.cl.uzh.ch/de.html) and the [Luxembourg Centre for Contemporary and Digital History (C2DH)](http://c2dh.uni.lu). The project is funded by the [Swiss National Science foundation](http://www.snf.ch/) (Grant CR- SII5_173719). Take a look at [our project homepage for more details](http://impresso-project.ch).
+
+
