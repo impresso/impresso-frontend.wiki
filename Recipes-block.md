@@ -48,11 +48,11 @@ You have the opportunity to create you own collections of articles. You can deci
 
 ## How to work with search suggestions
 
-Suggestions offer additional keywords for search and point to common OCR misspellings you may want to include in your search so as to retrieve more articles. We use word embeddings to realise this. This technique relies on the old idea that "You shall know a word by the company it keeps"
+Suggestions offer additional keywords for search and point to common OCR misspellings you may want to include in your search so as to retrieve more articles. We use word embeddings to realise this. This technique relies on the old idea that "You shall know a word by the company it keeps". Word embeddings represent words as vectors in a multidimensional space which reveal words which are similar to each other. 
 
-We use word embeddings to generate 
+..need to add more specific info on our approach...
 
-Word embeddings are a
+
 intro text
 * step
 * step
