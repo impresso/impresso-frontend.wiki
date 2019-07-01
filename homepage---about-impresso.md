@@ -1,0 +1,1 @@
+_impresso_. Media Monitoring of the Past is a Swiss-Luxembourgish research project and focuses on critical text mining of newspaper archives. We extract, process, link and visualise information from print media archives with the help of computational methods. 
