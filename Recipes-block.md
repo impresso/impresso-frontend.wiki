@@ -46,8 +46,13 @@ You have the opportunity to create you own collections of articles. You can deci
 ![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/create%20a%20collection.gif)
 
 
-## How to export a collection
+## How to work with search suggestions
 
+Suggestions offer additional keywords for search and point to common OCR misspellings you may want to include in your search so as to retrieve more articles. We use word embeddings to realise this. This technique relies on the old idea that "You shall know a word by the company it keeps"
+
+We use word embeddings to generate 
+
+Word embeddings are a
 intro text
 * step
 * step
