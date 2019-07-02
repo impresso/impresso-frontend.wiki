@@ -64,9 +64,9 @@ intro text
 
 
 
-## How to use newspaper metadata as filters
+## How to read the filters of newspaper metadata (SUGGESTION)
 
-intro text
+After each query, each interaction in the search environment, the filters of metadata are actualised to give an overview of the distribution of the query results among the metadata: the query results distributed among the newspaper titles or language. This distribution is indicated in brackets behind each metadata facet. 
 * step
 * step
 
