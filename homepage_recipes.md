@@ -1,6 +1,6 @@
 ## How to export articles and their metadata
 
-You can export the article texts and their metadata as .csv files for further analysis or just to keep a copy for yourself. In the exported .csv file you will have the most important metadata for each article as well as the full text.
+You can export the article texts and their metadata as .csv files for further analysis or just to keep a copy for yourself. In the exported .csv file you will have the most important metadata for each article as well as the full text. Mind that the .csv file needs to be imported in the UFT8 format for further use, with all the diacritic signs of the articles text. 
 
 ![How to export your date](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/export.gif)
 
@@ -24,7 +24,7 @@ To learn more about topic modeling, how it works and how we use it in the impres
 
 ## How to use the image search
 
-impresso uses machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
+*impresso* uses machine learning techniques to automatically identify images which are similar to each other. There are different ways to search for images in the corpus. 
 
 You can pick an image you are interested in and see if there are identical or similar images:
 
@@ -79,7 +79,7 @@ After each query, each interaction in the search environment, the filters of met
 
 ## How to curate an article collection (SUGGESTION)
 
-When you have saved a large number of articles into a collection, you can simply delete individual articles by removing the label that appears below the snippets. Don't forget to make a note of the curation in the dedicated space. 
+When you have saved a large number of articles into a collection, you can simply delete individual articles by removing the label that appears below the snippets. Don't forget to make a note of the curation in the dedicated space of the collection management. 
 * step
 * step
 
