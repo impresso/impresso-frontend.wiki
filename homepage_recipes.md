@@ -41,7 +41,7 @@ You can also upload your own image and check if there are similar images in our 
 
 ## How to update, manage, delete a collection
 
-You have the opportunity to create you own collections of articles. You can decide whether you would like a small number of handselected articles or rather a large, search-based collection of up to 10.000 articles. Note that a future release will add the possibility to compare and contrast collections.
+You have the opportunity to create you own collections of articles. You can decide whether you would like a small number of hand-selected articles or rather a large, search-based collection of up to 10.000 articles. The parameters of the query are saved together with the articles (number of hits, keywords, date range, topics used as filters, newspapers metadata used as filters), so you can keep track of how you created the collection. You just need to add a title. Note that a future release will add the possibility to compare and contrast collections.
 
 ![How to to search for images in the impresso corpus](https://raw.githubusercontent.com/impresso/impresso.github.io/master/assets/recipes_gifs/create%20a%20collection.gif)
 
@@ -77,9 +77,9 @@ After each query, each interaction in the search environment, the filters of met
 
 
 
-## How to use newspaper metadata as filters
+## How to curate an article collection (SUGGESTION)
 
-intro text
+When you have saved a large number of articles into a collection, you can simply delete individual articles by removing the label that appears below the snippets. Don't forget to make a note of the curation in the dedicated space. 
 * step
 * step
 
