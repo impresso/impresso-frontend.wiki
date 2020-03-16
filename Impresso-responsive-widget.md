@@ -16,5 +16,21 @@ Build an iframe with src attribute:
 
 `overlayBackgroundColor=rgba` (hex rgb plus transparency alpha, e.g. 'ff00cc94' for pseudo magenta)
 
-### Example
+
 http://localhost:8080/widget/#/p/GAZ-1843-03-08-a-p0003/a/GAZ-1843-03-08-a-i0007/?coords=79,842,1287,1359&coordsMargin=60&backgroundSize=contain&backgroundColor=00ffff&cssFilter=contrast-1.5&overlayBackgroundColor=ff00cc94
+
+### Example
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>The iframe element</h1>
+
+<iframe src="https://dev.impresso-project.ch/app/widget/#/p/GAZ-1843-03-08-a-p0003/a/GAZ-1843-03-08-a-i0007/?coords=79,842,1287,1359&coordsMargin=60&backgroundSize=contain&backgroundColor=00ffff&cssFilter=contrast-1.5&overlayBackgroundColor=ff00cc94" style="width:500px; height: 500px">
+  <p>Your browser does not support iframes.</p>
+</iframe>
+
+</body>
+</html>
+```
