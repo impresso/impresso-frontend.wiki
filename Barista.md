@@ -1,5 +1,3 @@
-# Barista Chat – how it works
-
 Barista is an in-app chat that helps users refine searches and understand Impresso features.
 
 ## Components and flow
